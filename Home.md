@@ -20,3 +20,5 @@ Welcome to the pizzaoven wiki!
 * https://shop.vitcas.com/hb60-hydraulic-bonded-adhesive.html
 * https://www.vitcas.com/prd/heat-resistant-adhesive-vitcas-hb-60
 * https://shop.vitcas.com/firebricks-230x114x64mm-6-p-asp.html
+* https://shop.vitcas.com/fire-bricks-arch-set-of-17bricks-en.html
+* https://shop.vitcas.com/vitcas-arch-fire-bricks-1363-p-asp.html
