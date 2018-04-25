@@ -10,6 +10,7 @@ Welcome to the pizzaoven wiki!
 * https://shop.vitcas.com/ceramic-fibre-board-1260-vitcas-insulating-board.html
 * https://shop.vitcas.com/concrete-cast-arch-heat-resistant-shape-for-wood-fired-oven-vitcas.html
 * https://www.vitcas.com/prd/outdoor-oven-cement
+* https://shop.vitcas.com/hps-heatproof-screed.html
 * https://shop.vitcas.com/vermiculite-fire-board-fire-proof-insulation.html
 * https://shop.vitcas.com/pizza-oven-wire-netting.html
 * https://shop.vitcas.com/vitcas-pizza-bread-oven-probe-thermometer-500-c-677-p-asp.html
