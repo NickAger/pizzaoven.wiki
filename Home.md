@@ -1,4 +1,7 @@
-Welcome to the pizzaoven wiki!
+
+* https://www.deliciousmagazine.co.uk/stories/how-to-build-a-wood-fired-pizza-oven/
+> 10-14 bags of builder’s sand (20kg each)
+> 125-175kg clay (the cheapest will do – try angliaclaysupplies.co.uk)
 
 * http://pinkbird.org/w/How_to_build_a_pizza_oven
 * http://pinkbird.org/w/Sourcing_materials_for_building_a_wood_fired_pizza
