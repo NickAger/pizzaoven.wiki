@@ -1,5 +1,11 @@
 Welcome to the pizzaoven wiki!
 
+* http://pinkbird.org/w/How_to_build_a_pizza_oven
+* http://pinkbird.org/w/Sourcing_materials_for_building_a_wood_fired_pizza
+* http://buildnaturally.blogspot.co.uk/2013/06/build-clay-cob-oven-in-your-yard.html
+
+> The amount of clay needed depends on the size oven you are building. So total clay needed is about 25 gallons for a 22-1/2" oven, about 35 gallons for a 27" oven, and about 50 gallons for a 36" oven.
+
 # Vitcas
 
 * [Oven Accessories](https://shop.vitcas.com/all-products/wood-fired-ovens/oven-accessories.html)
