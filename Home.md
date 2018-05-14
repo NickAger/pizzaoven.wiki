@@ -12,6 +12,12 @@
 
 > Sand: HOW MUCH?  Plan on about 300 to 500 lbs of sand if you are using clay soil with at least 50% sand content; if you are using bagged pottery clay, double the sand.
 
+# Clay suppliers
+* http://angliaclaysupplies.co.uk/catalogue.html - Red Earthenware 12.5kg- £5.54
+* https://www.valentineclays.co.uk/product/es-180-sculptingpizza-body - 12.5kg £9.32
+* http://www.ctmpotterssupplies.co.uk/earthstoneclaysdirect.html#EarthTerracotta - Exeter £164.04 250 kg 20 Bags E/S 65 Terracotta Crank
+
+
 # Vitcas
 
 * [Oven Accessories](https://shop.vitcas.com/all-products/wood-fired-ovens/oven-accessories.html)
