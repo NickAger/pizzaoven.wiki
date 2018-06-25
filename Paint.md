@@ -4,3 +4,7 @@ Looking at chimney paint and chimney sealers.
 
 * https://www.sandtex.co.uk/masonry/
 * Fireplace paint
+
+* https://www.permagard.co.uk/microshield?gclid=Cj0KCQjwpcLZBRCnARIsAMPBgF2_q0a7wL_HgJBB5-Lb7j2u-5L03xS3yr8vB0osAdaiSsMnWnaoa5UaAunxEALw_wcB
+
+> A high performance, solvent free, breathable, single coat exterior water repellent for the surface treatment of masonry to protect against penetrating damp
