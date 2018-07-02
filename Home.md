@@ -30,12 +30,9 @@ Some choice comments:
 
 > Anyway, to your list -- if toppings are flowing at all, you've got too many toppings. You definitely do want high protein flour - at least 12%, or higher if you can find it. When I lived in the UK this meant imported Canadian flour as the domestic product simply couldn't do it.
 
-> Don't "Moat" your pizza. The barren expanse of dried sauce and over-sized crust is the classic sign of "moating" the pizza. Spread the majority of the toppings as close to the edge as you'd like your crust to be, and reduce the amount of toppings (cheese, sauce, etc.) at the center. As the pizza cooks, the crust will rise, and the toppings will naturally flow to the center of the pie.
-
-> Never, ever, ever use cheap mozzarella. Especially if you are doing a sauce-less pizza.
-
 > They also import Manitoba flour in Italy to make pizza. High gluten is a must or it will just fall apart if it is the right thickness / cooked correctly. 90 seconds is faster than usual, but yes it is cooked fast. Neapolitan in Italy means thicker crust than other regions, but you are probably right that is what you are eating. Outside of Italy I am not sure many people would be able to recognize the difference.
 
+> Never, ever, ever use cheap mozzarella. Especially if you are doing a sauce-less pizza.
 
 # Links
 * https://www.reddit.com/r/Pizza/wiki/recipe/dough
