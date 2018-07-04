@@ -1,0 +1,1 @@
+* Manna from Devon [Cuttlefish stew](http://www.mannafromdevon.com/general/black-gold-devon-coast/)
