@@ -1,0 +1,2 @@
+* Video: [Manna from Devon's Wood Fired Pizza](https://www.youtube.com/watch?v=AY_3O_JLW2A)
+* Blog post: [Manna from Devon's Wood Fired Pizza](http://www.mannafromdevon.com/woodfired/manna-devons-wood-fired-pizza-masterclass/)
