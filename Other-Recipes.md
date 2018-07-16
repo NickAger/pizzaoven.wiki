@@ -1,4 +1,4 @@
-* Manna from Devon [Cuttlefish stew](http://www.mannafromdevon.com/general/black-gold-devon-coast/)
+* Manna from Devon [Cuttlefish stew](http://www.mannafromdevon.com/general/black-gold-devon-coast/) - in season in autumn and winter
 * [Pastel de Nata](http://cheapoutdoorovens.com/blog/11_Traditional-Custard-Tarts-Pastel-de-Nata)
 * [Rack of lamb](https://www.youtube.com/watch?v=oPj6vRchkls)
 * Manna from Devon [Salt & Pepper Squid with Lemon Mayo](https://www.youtube.com/watch?v=XzI1Vfi3V9s)
