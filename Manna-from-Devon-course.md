@@ -30,4 +30,8 @@
 * Mozzarella
 * Grate parmesan over the top (for flavour)
 
- 
+## Cooking the pizza
+* Check temperature of the oven base (around 350&deg;C)
+* Check the pizza moves on the peel before putting into the oven
+* Gentle movement with the peel (I was too aggressive)
+* Move the pizza with the peel by moving the peel towards me.
